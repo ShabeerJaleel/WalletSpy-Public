@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+      "outDir": "dist",
+      "sourceMap": true,   
+      "declaration": true,               // Generates corresponding '.d.ts' files
+      "declarationMap": true,            // Generates source maps for declarations (optional)
+      "emitDeclarationOnly": false,      // Set to true if you only want to emit declarations
+      "module": "commonjs",
+      "target": "es6",
+      "strict": true,
+      "esModuleInterop": true,
+      "moduleResolution": "node",
+      "skipLibCheck": true,              // Skips type checking of declaration files
+      "forceConsistentCasingInFileNames": true
+    },
+    "include": ["src"],
+    "exclude": ["node_modules", "dist"]
+  }

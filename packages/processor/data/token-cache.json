@@ -1,0 +1,22 @@
+{
+  "SOL": {
+    "symbol": "SOL",
+    "name": "Solana",
+    "decimals": 9
+  },
+  "SO11111111111111111111111111111111111111112": {
+    "symbol": "SOL",
+    "name": "Solana",
+    "decimals": 9
+  },
+  "EPJFWDD5AUFQSSQEM2QN1XZYBAPE8G4WEGGKZWYTDT1V": {
+    "symbol": "USDC",
+    "name": "USD Coin",
+    "decimals": 6
+  },
+  "ES9VMFRZACERMJFRF4H2FYD4KCONKY11MCCE8BENWNYNB": {
+    "symbol": "USDT",
+    "name": "USDT",
+    "decimals": 6
+  }
+}

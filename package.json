@@ -1,0 +1,19 @@
+{
+  "name": "root",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "lerna": "^8.1.9",
+    "pm2": "^5.1.0",
+    "ts-node": "^10.9.2"
+  },
+  "scripts": {
+    "start:pm2": "pm2 start pm2.config.js",
+    "stop:pm2": "pm2 stop pm2.config.js",
+    "restart:pm2": "pm2 restart pm2.config.js",
+    "build": "lerna run build"
+  }
+}
